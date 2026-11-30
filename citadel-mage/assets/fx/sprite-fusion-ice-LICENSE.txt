@@ -1,3 +1,5 @@
+Sprite Fusion Ice and Lightning effects
+
 MIT License
 
 Copyright (c) 2026 Hugo Duprez
