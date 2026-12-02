@@ -100,5 +100,29 @@
   "boss-slime": {
     "skeleton": "Kingslime/Mon_Kingslime.json",
     "atlas": "Kingslime/Mon_Kingslime-ink.atlas"
+  },
+  "forest-mushroom": {
+    "skeleton": "ForestMushroom/Mon_ForestMushroom.json",
+    "atlas": "ForestMushroom/Mon_ForestMushroom.atlas"
+  },
+  "water-slime": {
+    "skeleton": "WaterSlime/Mon_WaterSlime.json",
+    "atlas": "WaterSlime/Mon_WaterSlime.atlas"
+  },
+  "sand-scorpion": {
+    "skeleton": "SandScorpion/Mon_SandScorpion.json",
+    "atlas": "SandScorpion/Mon_SandScorpion.atlas"
+  },
+  "ice-slime": {
+    "skeleton": "IceSlime/Mon_IceSlime.json",
+    "atlas": "IceSlime/Mon_IceSlime.atlas"
+  },
+  "lava-golem": {
+    "skeleton": "LavaGolem/Mon_LavaGolem.json",
+    "atlas": "LavaGolem/Mon_LavaGolem.atlas"
+  },
+  "skeleton-knight": {
+    "skeleton": "SkeletonKnight/Mon_SkeletonKnight.json",
+    "atlas": "SkeletonKnight/Mon_SkeletonKnight.atlas"
   }
 }
